@@ -1,0 +1,56 @@
+Board Game Box @Gmail - Fwd: BGM-order#202511199543 image not good for production..pdf@20251119_DT0048_length_296_width_296_height_47_depth_1.6.PDF  @Board Game Box Dear 
+
+Thanks for your order 202511199543.
+
+We noticed that your order design have some issue needs your help confirm :
+
+1 .  The game box design is not fit our template ,please use our template to design  : 
+
+
+-2未按模板设计.png
+
+2.  The game board has some pattern too near the cutting line, will be cut ,do you need adjustment ? 
+
+
+-1图字被切.png
+
+3. All the game cards due with cutting deviation will have thin uneven color border ,do you need adjustment  ？
+
+
+062.png
+
+
+
+Could you please confirm if this is acceptable to print?
+
+If you are willing to proceed with the order as it is, we will certainly process it immediately once confirmed.
+
+If this is not what you intended, to make changes to your order directly, please click on the link below and locate the you to re-edit your order as needed.
+
+
+
+I have released you right to modify order, you can enter order and click "Modify" button on top right corner to edit order and reupload revised files.
+PS: only if you register our website as website member, you can modify existing order; if you submitted order as guest, please register our website first.
+
+https://www.boardgamesmaker.com/account/acc_order_details.aspx?orderNo=88BF6DC7887645F2BEC4FC9E61B2A1D3
+
+After you make changes to order OR you think the designing issue is good to go, please reply this email to let us know, if not, we will keep hold order production!
+
+
+Best Regards
+MaggieDownload our template from the below link and follow the below steps:
+Download templates here
+
+Open the file in your own graphical editing software such as Adobe Illustrator or PhotoShop from your computer
+
+Create a new layer group called "CMYK" in the file. Put all your artwork objects for print into this group.
+
+Hide all the information layers so that only your artwork is visible in the file.
+
+Convert all text to outlines.
+
+Save your files in CS2 version or below
+
+Once you're done, upload your completed file by clicking on the "Upload File" button
+
+Give me the fixed printout for the box use the browser to add and fix chanegs recursivrl
